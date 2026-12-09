@@ -1747,6 +1747,240 @@
           "bytes": 5423356
         }
       }
+    },
+{
+  "n": 24,
+  "try": "/ai-images",
+  "langs": {
+    "en": {
+      "title": "Change one color on a Chorsu Bazaar poster",
+      "brief": "Brush over the red umbrella and turn it yellow with Nano Banana 3.",
+      "learn": [
+        "Select the umbrella with the brush",
+        "Describe the color change"
+      ],
+      "video": "new-lessons/lesson-24/en-16x9.mp4",
+      "poster": "new-lessons/lesson-24/en-16x9.jpg",
+      "seconds": 32.0,
+      "bytes": 2774288,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-24/en-16x9.mp4",
+          "poster": "new-lessons/lesson-24/en-16x9.jpg",
+          "bytes": 2774288
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-24/en-9x16.mp4",
+          "poster": "new-lessons/lesson-24/en-9x16.jpg",
+          "bytes": 3602044
+        }
+      }
+    },
+    "ru": {
+      "title": "Меняем цвет зонта на постере базара Чорсу",
+      "brief": "Выделите красный зонт кистью и измените его цвет на жёлтый в Nano Banana 3.",
+      "learn": [
+        "Выделить зонт кистью",
+        "Задать цвет выделенной области"
+      ],
+      "video": "new-lessons/lesson-24/ru-16x9.mp4",
+      "poster": "new-lessons/lesson-24/ru-16x9.jpg",
+      "seconds": 32.0,
+      "bytes": 2809812,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-24/ru-16x9.mp4",
+          "poster": "new-lessons/lesson-24/ru-16x9.jpg",
+          "bytes": 2809812
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-24/ru-9x16.mp4",
+          "poster": "new-lessons/lesson-24/ru-9x16.jpg",
+          "bytes": 3639077
+        }
+      }
+    },
+    "uz": {
+      "title": "Chorsu posterida soyabon rangini oʻzgartirish",
+      "brief": "Nano Banana 3 da qizil soyabonni moʻyqalam bilan belgilab, sariq rangga oʻzgartiring.",
+      "learn": [
+        "Soyabonni moʻyqalam bilan belgilash",
+        "Belgilangan joy rangini oʻzgartirish"
+      ],
+      "video": "new-lessons/lesson-24/uz-16x9.mp4",
+      "poster": "new-lessons/lesson-24/uz-16x9.jpg",
+      "seconds": 32.0,
+      "bytes": 2811395,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-24/uz-16x9.mp4",
+          "poster": "new-lessons/lesson-24/uz-16x9.jpg",
+          "bytes": 2811395
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-24/uz-9x16.mp4",
+          "poster": "new-lessons/lesson-24/uz-9x16.jpg",
+          "bytes": 3640432
+        }
+      }
     }
+  }
+},
+{
+  "n": 25,
+  "try": "/ai-images",
+  "langs": {
+    "en": {
+      "title": "From juice bottle to brand poster",
+      "brief": "Change the cap color, cut the bottle out of its background and build a poster in Nano Banana 3.",
+      "learn": [
+        "Recolor the bottle cap with the brush",
+        "Create a bottle cutout for a poster"
+      ],
+      "video": "new-lessons/lesson-25/en-16x9.mp4",
+      "poster": "new-lessons/lesson-25/en-16x9.jpg",
+      "seconds": 24.0,
+      "bytes": 2063536,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-25/en-16x9.mp4",
+          "poster": "new-lessons/lesson-25/en-16x9.jpg",
+          "bytes": 2063536
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-25/en-9x16.mp4",
+          "poster": "new-lessons/lesson-25/en-9x16.jpg",
+          "bytes": 2201670
+        }
+      }
+    },
+    "ru": {
+      "title": "От бутылки сока до рекламного постера",
+      "brief": "Измените цвет крышки, отделите бутылку от фона и соберите постер в Nano Banana 3.",
+      "learn": [
+        "Изменить цвет крышки кистью",
+        "Вырезать бутылку для постера"
+      ],
+      "video": "new-lessons/lesson-25/ru-16x9.mp4",
+      "poster": "new-lessons/lesson-25/ru-16x9.jpg",
+      "seconds": 24.0,
+      "bytes": 2081391,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-25/ru-16x9.mp4",
+          "poster": "new-lessons/lesson-25/ru-16x9.jpg",
+          "bytes": 2081391
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-25/ru-9x16.mp4",
+          "poster": "new-lessons/lesson-25/ru-9x16.jpg",
+          "bytes": 2194630
+        }
+      }
+    },
+    "uz": {
+      "title": "Sharbat uchun reklama posteri yaratish",
+      "brief": "Nano Banana 3 da qopqoq rangini oʻzgartiring, shishani fondan ajrating va posterga joylang.",
+      "learn": [
+        "Qopqoq rangini moʻyqalam yordamida oʻzgartirish",
+        "Poster uchun shishani fondan ajratish"
+      ],
+      "video": "new-lessons/lesson-25/uz-16x9.mp4",
+      "poster": "new-lessons/lesson-25/uz-16x9.jpg",
+      "seconds": 24.0,
+      "bytes": 2077284,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-25/uz-16x9.mp4",
+          "poster": "new-lessons/lesson-25/uz-16x9.jpg",
+          "bytes": 2077284
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-25/uz-9x16.mp4",
+          "poster": "new-lessons/lesson-25/uz-9x16.jpg",
+          "bytes": 2204604
+        }
+      }
+    }
+  }
+},
+{
+  "n": 26,
+  "try": "/film-studio",
+  "langs": {
+    "en": {
+      "title": "Compare four AI video models on one café scene",
+      "brief": "Watch four 10-second takes side by side. Standard used 19 tokens, Gemini 153, HappyWan 445 and Seedance 484.",
+      "learn": [
+        "Compare framing and performance across models",
+        "Read the token difference against KAMOD Video Standard"
+      ],
+      "video": "new-lessons/lesson-26/en-16x9.mp4",
+      "poster": "new-lessons/lesson-26/en-16x9.jpg",
+      "seconds": 14.0,
+      "bytes": 2129996,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-26/en-16x9.mp4",
+          "poster": "new-lessons/lesson-26/en-16x9.jpg",
+          "bytes": 2129996
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-26/en-9x16.mp4",
+          "poster": "new-lessons/lesson-26/en-9x16.jpg",
+          "bytes": 2149978
+        }
+      }
+    },
+    "ru": {
+      "title": "Одна сцена в кафе и четыре видеомодели",
+      "brief": "Сравните четыре дубля по 10 секунд. Standard стоил 19 токенов, Gemini — 153, HappyWan — 445, Seedance — 484.",
+      "learn": [
+        "Сравнить игру персонажей и композицию кадра",
+        "Посчитать разницу в цене относительно KAMOD Video Standard"
+      ],
+      "video": "new-lessons/lesson-26/ru-16x9.mp4",
+      "poster": "new-lessons/lesson-26/ru-16x9.jpg",
+      "seconds": 14.0,
+      "bytes": 2131571,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-26/ru-16x9.mp4",
+          "poster": "new-lessons/lesson-26/ru-16x9.jpg",
+          "bytes": 2131571
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-26/ru-9x16.mp4",
+          "poster": "new-lessons/lesson-26/ru-9x16.jpg",
+          "bytes": 2150077
+        }
+      }
+    },
+    "uz": {
+      "title": "Kafedagi bitta sahnani toʻrtta modelda solishtirish",
+      "brief": "10 soniyalik toʻrtta dublni tomosha qiling. Standard uchun 19 token, Gemini uchun 153, HappyWan uchun 445, Seedance uchun 484 token sarflandi.",
+      "learn": [
+        "Dubllarda ijro va kadr tuzilishini solishtirish",
+        "Har bir dubl narxini KAMOD Video Standard bilan solishtirish"
+      ],
+      "video": "new-lessons/lesson-26/uz-16x9.mp4",
+      "poster": "new-lessons/lesson-26/uz-16x9.jpg",
+      "seconds": 14.0,
+      "bytes": 2131994,
+      "formats": {
+        "16x9": {
+          "video": "new-lessons/lesson-26/uz-16x9.mp4",
+          "poster": "new-lessons/lesson-26/uz-16x9.jpg",
+          "bytes": 2131994
+        },
+        "9x16": {
+          "video": "new-lessons/lesson-26/uz-9x16.mp4",
+          "poster": "new-lessons/lesson-26/uz-9x16.jpg",
+          "bytes": 2155482
+        }
+      }
+    }
+  }
+}
   ]
 }
