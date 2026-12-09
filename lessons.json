@@ -1750,7 +1750,7 @@
     },
 {
   "n": 24,
-  "try": "/ai-images",
+  "try": "/images",
   "langs": {
     "en": {
       "title": "Change one color on a Chorsu Bazaar poster",
@@ -1828,7 +1828,7 @@
 },
 {
   "n": 25,
-  "try": "/ai-images",
+  "try": "/images",
   "langs": {
     "en": {
       "title": "From juice bottle to brand poster",
